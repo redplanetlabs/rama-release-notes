@@ -2,7 +2,7 @@
 
 November 12th, 2026
 
-Clojure API users should use Clojure 1.12.6.
+Clojure API users must use Clojure 1.12.6.
 
 Minimum Java version for this release is Java 17.
 
@@ -17,7 +17,7 @@ Minimum Java version for this release is Java 17.
 
 July 6th, 2026
 
-Clojure API users should use Clojure 1.12.4.
+Clojure API users must use Clojure 1.12.4.
 
 - Add more value collection manipulation navigators: `transformCollected`, `collectField`, `transformCollectedFields`, and `collectedFieldsView`
 - Add dynamic option target to module log
@@ -31,7 +31,7 @@ Clojure API users should use Clojure 1.12.4.
 
 May 29th, 2026
 
-Clojure API users should use Clojure 1.12.4.
+Clojure API users must use Clojure 1.12.4.
 
 - Fix regression from 1.7.0 where destructuring was no longer allowed in arg vectors for `deframaop` / `deframafn`
 - Fix benign import warning
@@ -40,7 +40,7 @@ Clojure API users should use Clojure 1.12.4.
 
 May 27th, 2026
 
-Clojure API users should use Clojure 1.12.4.
+Clojure API users must use Clojure 1.12.4.
 
 - Rama Cluster UI API is now OpenAPI 3.1.0 conformant. The specification is available at `/openapi.json`. This enables AI agents to explore a cluster and debug issues.
 - Expose UUIDv7 helpers in Java as `com.rpl.rama.Helpers#randomUUID7` and Clojure as `com.rpl.rama.ops/random-uuid7`
@@ -58,7 +58,7 @@ Clojure API users should use Clojure 1.12.4.
 
 March 16th, 2026
 
-Clojure API users should use Clojure 1.12.4.
+Clojure API users must use Clojure 1.12.4.
 
 - Reduce latency of microbatch processing by eliminating overhead in priming and commit phases and initiating replication of PState changes during processing phase
 - Fix handling of Zookeeper connections so Rama is tolerant to Zookeeper nodes being down
@@ -70,7 +70,7 @@ Clojure API users should use Clojure 1.12.4.
 
 January 23rd, 2026
 
-Clojure API users should use Clojure 1.12.4.
+Clojure API users must use Clojure 1.12.4.
 
 - Improve depot migrations to continue applying migration function to new appends to ease transition for clients appending old records to new records. This now requires depot migration functions to be idempotent.
 - Change foreign clients to have a constant request source to eliminate unbounded session creation when using clients on many threads or virtual threads.
@@ -83,7 +83,7 @@ Clojure API users should use Clojure 1.12.4.
 
 December 21st, 2025
 
-Clojure API users should use Clojure 1.12.2.
+Clojure API users must use Clojure 1.12.2.
 
 - Fix replication issues when proxies are active by ensuring replicas always use same transform method as leaders
 - Fix issue introduced in 1.3.0 where proxies would resync unnecessarily due to not heartbeating correctly
@@ -94,7 +94,7 @@ Clojure API users should use Clojure 1.12.2.
 
 December 12th, 2025
 
-Clojure API users should use Clojure 1.12.2.
+Clojure API users must use Clojure 1.12.2.
 
 - Improve data transfer reliability during module update and scaling when disk is slow
 - Fix replication issues with `subset` and `key` navigators when using proxies on PStates
@@ -106,7 +106,7 @@ Clojure API users should use Clojure 1.12.2.
 
 October 15th, 2025
 
-Clojure API users should use Clojure 1.12.2.
+Clojure API users must use Clojure 1.12.2.
 
 - Added "multi source" feature that enables the same depot to be consumed multiple times by the same topology. Additional sources must provide a "source ID" on the "source" call so progress can be tracked across module updates. The sources will sync with each other once they get close enough and process the exact same offsets together, atomically.  The Cluster UI for the topology has a new section showing which sources are synced or not. Once sources are synced, the module can be updated to remove the multiple sources and combine the code into one source.
 - Add new foreign API on cluster manager to get the latest processed offsets for all partitions of all depots subscribed to by a microbatch topology
@@ -132,7 +132,7 @@ June 2nd, 2025
 
 Monitoring module should be destroyed/redeployed when upgrading.
 
-Clojure API users should use with Clojure 1.12.0.
+Clojure API users must use with Clojure 1.12.0.
 
 - Added "instant depot migrations" feature that enables all depot records to be transformed to a new value or removed from the depot. Like PState migrations, depot migrations take effect instantly by applying the depot migration function on read while the contents on disk are migrated in the background. https://redplanetlabs.com/docs/~/depots.html#_migrations
 - Added "module operation log" to Cluster UI that shows all module activity including updates, scales, dynamic option changes, leadership balancing, and microbatch pauses/resumes
@@ -169,7 +169,7 @@ March 18th, 2025
 
 Monitoring module should be destroyed/redeployed when upgrading from a pre-1.0.0 release.
 
-Clojure API users should use with Clojure 1.12.0.
+Clojure API users must use with Clojure 1.12.0.
 
 - Add option to specify metadata string with module deploys and updates. Metadata is displayed in the Cluster UI.
 - Add new dynamic option `topology.microbatch.force.delay.millis` to force a delay between microbatches. This creates fewer, larger microbatches that increases latency but reduces overall overhead.
