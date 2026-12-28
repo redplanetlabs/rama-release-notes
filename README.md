@@ -1,3 +1,19 @@
+# 1.11.0
+
+December 28th, 2026
+
+Clojure API users must use Clojure 1.12.6
+
+Minimum Java version for this release is Java 17.
+
+**Note that rama-s3-backup-provider must be updated to 1.2.0 with this version.**
+
+- Improve compiler so modules can define many more topologies
+- Add optional RAMA_RESOURCE_DIR environment variable to control where rama script finds rama.yaml and other static resources
+- Remove duplicate lz4 dependency
+- Improve backup GC to use much less memory by processing files and task manifests incrementally rather than loaded all at once
+- Fix backup GC progress reporting bug that would cause premature timeouts
+
 # 1.10.0
 
 November 12th, 2026
